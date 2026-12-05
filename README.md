@@ -1,6 +1,6 @@
 # Hi, I'm Iftikhar Ahmed 👋
 
-### Claude AI Developer · AI Agents & Automation · Full-Stack Developer
+### AI Solutions Engineer | AI Agents, RAG, MCP & Business Automation | Claude API | n8n | Full-Stack Development
 
 I build AI agents and production software with **Anthropic Claude**: Claude Code for planning, coding, debugging and deployment, and the Claude API for agents that use tools and return structured data.
 
